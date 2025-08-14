@@ -1,0 +1,12 @@
+<?php
+
+namespace App\Filament\Resources\HomepageSettingsResource\Pages;
+
+use App\Filament\Resources\HomepageSettingsResource;
+use Filament\Actions;
+use Filament\Resources\Pages\CreateRecord;
+
+class CreateHomepageSettings extends CreateRecord
+{
+    protected static string $resource = HomepageSettingsResource::class;
+}
